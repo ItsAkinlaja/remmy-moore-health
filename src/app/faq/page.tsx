@@ -1,6 +1,7 @@
 import Navbar from "@/components/Navbar";
 import PageHero from "@/components/PageHero";
 import FAQSection from "@/components/FAQSection";
+import { faqs } from "@/data/faqs";
 import Footer from "@/components/Footer";
 import FloatingCTA from "@/components/FloatingCTA";
 
@@ -20,8 +21,25 @@ export const metadata = {
 };
 
 export default function FAQPage() {
+  const faqSchema = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faqs.map((faq) => ({
+      "@type": "Question",
+      name: faq.question,
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: faq.answer,
+      },
+    })),
+  };
+
   return (
     <main>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+      />
       <Navbar />
       <PageHero
         title="Frequently Asked Questions"

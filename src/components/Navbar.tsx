@@ -116,18 +116,29 @@ export default function Navbar() {
               </motion.button>
             </div>
 
-            {/* Mobile menu button */}
-            <button
-              onClick={() => setMobileOpen(!mobileOpen)}
-              className={`lg:hidden p-2 rounded-lg transition-colors ${
-                scrolled ? "text-slate-700 hover:bg-slate-100" : "text-white hover:bg-white/10"
-              }`}
-              aria-label={mobileOpen ? "Close menu" : "Open menu"}
-              aria-expanded={mobileOpen}
-              aria-controls="mobile-menu"
-            >
-              {mobileOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
-            </button>
+            {/* Mobile header actions */}
+            <div className="flex items-center gap-2 lg:hidden">
+              <a
+                href="tel:+16785994555"
+                className={`p-2 rounded-lg transition-colors ${
+                  scrolled ? "text-slate-700 hover:bg-slate-100" : "text-white hover:bg-white/10"
+                }`}
+                aria-label="Call us"
+              >
+                <Phone className="w-5 h-5" aria-hidden="true" />
+              </a>
+              <button
+                onClick={() => setMobileOpen(!mobileOpen)}
+                className={`p-2 rounded-lg transition-colors ${
+                  scrolled ? "text-slate-700 hover:bg-slate-100" : "text-white hover:bg-white/10"
+                }`}
+                aria-label={mobileOpen ? "Close menu" : "Open menu"}
+                aria-expanded={mobileOpen}
+                aria-controls="mobile-menu"
+              >
+                {mobileOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
+              </button>
+            </div>
           </div>
         </div>
       </motion.header>

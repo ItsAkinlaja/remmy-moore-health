@@ -33,13 +33,39 @@ export default function Breadcrumb({ variant = "default" }: BreadcrumbProps) {
     isLast: i === segments.length - 1,
   }));
 
+  const BASE_URL = "https://www.remmymoorehealth.com";
+
+  const breadcrumbSchema = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      {
+        "@type": "ListItem",
+        position: 1,
+        name: "Home",
+        item: BASE_URL,
+      },
+      ...crumbs.map((crumb, i) => ({
+        "@type": "ListItem",
+        position: i + 2,
+        name: crumb.label,
+        item: `${BASE_URL}${crumb.href}`,
+      })),
+    ],
+  };
+
   const isHero = variant === "hero";
 
   return (
-    <nav
-      aria-label="Breadcrumb"
-      className={`w-full ${isHero ? "bg-transparent" : "bg-white border-b border-slate-100"}`}
-    >
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
+      />
+      <nav
+        aria-label="Breadcrumb"
+        className={`w-full ${isHero ? "bg-transparent" : "bg-white border-b border-slate-100"}`}
+      >
       <div className={`max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 ${isHero ? "flex justify-center" : ""}`}>
         <ol
           className={`flex items-center gap-1 py-3 text-sm ${isHero ? "text-white/80" : "text-slate-400"}`}
@@ -87,5 +113,6 @@ export default function Breadcrumb({ variant = "default" }: BreadcrumbProps) {
         </ol>
       </div>
     </nav>
+    </>
   );
 }

@@ -6,7 +6,7 @@
 export default function LocalBusinessSchema() {
   const schema = {
     "@context": "https://schema.org",
-    "@type": "HomeAndConstructionBusiness",
+    "@type": "MedicalBusiness",
     "@id": "https://www.remmymoorehealth.com/#organization",
     name: "Remmy Moore Home Health Care Agency LLC",
     alternateName: "Remmy Moore Health Care",
@@ -90,8 +90,8 @@ export default function LocalBusinessSchema() {
           "Saturday",
           "Sunday",
         ],
-        opens: "00:00",
-        closes: "23:59",
+        opens: "08:00",
+        closes: "18:00",
       },
     ],
     priceRange: "$$",
@@ -175,13 +175,7 @@ export default function LocalBusinessSchema() {
       "@type": "Person",
       name: "Remmy Moore",
     },
-    aggregateRating: {
-      "@type": "AggregateRating",
-      ratingValue: "4.9",
-      reviewCount: "47",
-      bestRating: "5",
-      worstRating: "1",
-    },
+
   };
 
   return (

@@ -3,6 +3,7 @@
 import { useRef } from "react";
 import { motion, useScroll, useTransform } from "framer-motion";
 import Link from "next/link";
+import Image from "next/image";
 import {
   Shield,
   CheckCircle,
@@ -40,15 +41,16 @@ export default function Hero() {
     >
       {/* ── BACKGROUND ──────────────────────────────────────── */}
       <motion.div className="absolute inset-0 z-0" style={{ y: bgY }}>
-        <div
-          className="absolute inset-0 scale-105 bg-cover bg-center bg-no-repeat"
-          style={{
-            backgroundImage:
-              "url('https://ik.imagekit.io/scmchurch/mateo-hernandez-reyes-YgY1ITp8PMM-unsplash.jpg')",
-          }}
-          role="img"
-          aria-label="Compassionate caregiver with patient at home"
-        />
+        <div className="absolute inset-0 scale-105 overflow-hidden">
+          <Image
+            src="https://ik.imagekit.io/scmchurch/mateo-hernandez-reyes-YgY1ITp8PMM-unsplash.jpg"
+            alt="Compassionate caregiver with patient at home"
+            fill
+            priority
+            sizes="100vw"
+            className="object-cover object-center scale-105"
+          />
+        </div>
 
         {/* primary overlay — dark left, transparent right */}
         <div className="absolute inset-0 bg-gradient-to-r from-slate-950/88 via-slate-900/65 to-slate-800/25" />

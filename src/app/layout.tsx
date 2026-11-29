@@ -113,8 +113,6 @@ export default function RootLayout({
     <html lang="en" suppressHydrationWarning>
       <head>
         <meta name="format-detection" content="telephone=yes" />
-        {/* Canonical domain without www */}
-        <link rel="canonical" href={baseUrl} />
         {/* JSON-LD Local Business structured data */}
         <LocalBusinessSchema />
       </head>
