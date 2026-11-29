@@ -119,7 +119,7 @@ export default function Navbar() {
             {/* Mobile header actions */}
             <div className="flex items-center gap-2 lg:hidden">
               <a
-                href="tel:+16785994555"
+                href="tel:+16785994557"
                 className={`p-2 rounded-lg transition-colors ${
                   scrolled ? "text-slate-700 hover:bg-slate-100" : "text-white hover:bg-white/10"
                 }`}
