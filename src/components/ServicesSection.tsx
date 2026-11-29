@@ -37,7 +37,7 @@ const services = [
     icon: Users,
     title: "Elderly Care",
     description: "Safety and cognitive engagement focused care to help seniors thrive in their own homes.",
-    image: "https://images.unsplash.com/photo-1517841905240-472988babdf9?w=1200&h=900&fit=crop",
+    image: "https://ik.imagekit.io/scmchurch/body-image-care-home.jpg",
   },
   {
     icon: Baby,

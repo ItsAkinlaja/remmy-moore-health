@@ -45,6 +45,8 @@ export default function FAQPage() {
         title="Frequently Asked Questions"
         subtitle="Find Answers to Your Questions"
         image="https://ik.imagekit.io/scmchurch/national-cancer-institute-tl447mekwuQ-unsplash.jpg?updatedAt=1778872749039"
+        hideBreadcrumb
+        titleSize="sm"
       />
       <FAQSection />
       <Footer />

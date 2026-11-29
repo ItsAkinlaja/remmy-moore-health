@@ -15,6 +15,10 @@ interface PageHeroProps {
   overlayOpacity?: number;
   /** Optional text color (default: white) */
   textColor?: string;
+  /** Hide the breadcrumb inside the hero */
+  hideBreadcrumb?: boolean;
+  /** Title size: "default" = 4xl–7xl, "sm" = 3xl–4xl */
+  titleSize?: "default" | "sm";
 }
 
 export default function PageHero({
@@ -23,6 +27,8 @@ export default function PageHero({
   subtitle,
   overlayOpacity = 0.6,
   textColor = "white",
+  hideBreadcrumb = false,
+  titleSize = "default",
 }: PageHeroProps) {
   // Hero height: mobile 35vh, desktop 50vh
   const heightClass = "h-[35vh] md:h-[50vh]";
@@ -49,13 +55,19 @@ export default function PageHero({
       <div className="relative z-20 h-full flex flex-col items-center justify-center px-4 sm:px-6 lg:px-8 text-center">
         <div className="max-w-4xl mx-auto">
           {/* Breadcrumb inside Hero */}
-          <div className="mb-6">
-            <Breadcrumb variant="hero" />
-          </div>
+          {!hideBreadcrumb && (
+            <div className="mb-6">
+              <Breadcrumb variant="hero" />
+            </div>
+          )}
 
           {/* Title */}
           <h1
-            className="text-4xl sm:text-5xl lg:text-7xl font-bold mb-4 leading-tight tracking-tight"
+            className={`font-bold mb-4 leading-tight tracking-tight ${
+              titleSize === "sm"
+                ? "text-3xl sm:text-4xl lg:text-5xl"
+                : "text-4xl sm:text-5xl lg:text-7xl"
+            }`}
             style={{ color: textColor }}
           >
             {title}
