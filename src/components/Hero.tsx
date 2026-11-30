@@ -100,7 +100,7 @@ export default function Hero() {
             transition={{ duration: 0.6, delay: 0.45 }}
             className="text-base sm:text-lg text-white/65 leading-relaxed mb-10 max-w-lg"
           >
-            Remmy Moore Healthcare Agency LLC provides adult home health care in Rockmart and surrounding Georgia communities, including skilled nursing, wound care, CNA and personal care services, respite care, companionship, and help with activities of daily living. Private pay is accepted. In addition, Remmy Moore is a Georgia Medicaid-enrolled provider for the Georgia Pediatric Program (GAPP) for medically fragile children and youth under 21.
+            Remmy Moore Healthcare Agency LLC provides skilled nursing, personal care, and home health services in Rockmart, GA — for adults, families, and medically fragile children through Georgia's GAPP program. Private pay and Medicaid accepted.
           </motion.p>
 
           {/* CTAs */}

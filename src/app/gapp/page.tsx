@@ -3,6 +3,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import PageHero from "@/components/PageHero";
 import FloatingCTA from "@/components/FloatingCTA";
+import Image from "next/image";
 import {
   Stethoscope,
   Heart,
@@ -51,16 +52,8 @@ const services = [
 ];
 
 const counties = [
-  "Polk",
-  "Paulding",
-  "Cobb",
-  "Cherokee",
-  "Floyd",
-  "Bartow",
-  "Douglas",
-  "Gwinnett",
-  "DeKalb",
-  "Fulton",
+  "Polk","Paulding","Cobb","Cherokee",
+  "Floyd","Bartow","Douglas","Gwinnett","DeKalb","Fulton",
 ];
 
 const steps = [
@@ -88,9 +81,10 @@ export default function GappPage() {
       <PageHero
         title="Georgia Pediatric Program (GAPP)"
         subtitle="Skilled Home Nursing for Medically Fragile Children"
-        image="https://ik.imagekit.io/scmchurch/national-cancer-institute-tl447mekwuQ-unsplash.jpg?updatedAt=1778872749039"
+        image="https://ik.imagekit.io/scmchurch/WhatsApp%20Image%202026-11-30%20at%2017.59.10.jpeg"
         hideBreadcrumb={false}
         titleSize="sm"
+        overlayOpacity={0.82}
       />
 
       {/* Section 1 — Intro */}
@@ -112,16 +106,15 @@ export default function GappPage() {
           <div className="flex flex-wrap gap-4 mt-8">
             <a
               href="tel:+16785994557"
-              className="bg-blue-600 text-white px-6 py-3 rounded-lg font-semibold hover:bg-blue-700 transition-colors"
+              className="inline-flex items-center gap-2 bg-blue-600 text-white px-6 py-3 rounded-lg font-semibold hover:bg-blue-700 transition-colors"
             >
+              <Phone className="w-4 h-4" />
               Call (678) 599-4557
             </a>
-            <button
-              type="button"
-              className="border-2 border-blue-600 text-blue-600 px-6 py-3 rounded-lg font-semibold cursor-default"
-            >
-              Fax a Referral: (678) 530-1012
-            </button>
+            <div className="inline-flex items-center gap-2 border-2 border-blue-600 text-blue-600 px-6 py-3 rounded-lg font-semibold">
+              <Printer className="w-4 h-4" />
+              Fax: (678) 530-1012
+            </div>
           </div>
         </div>
       </section>
@@ -149,12 +142,15 @@ export default function GappPage() {
 
       {/* Section 3 — Counties Served */}
       <section className="bg-white py-20">
-        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h2 className="text-3xl font-bold text-slate-900 mb-4">Counties We Serve</h2>
-          <p className="text-slate-600 mb-10">
-            We currently serve 10 Georgia counties for both adult home health and GAPP referrals.
-          </p>
-          <div className="flex flex-wrap gap-3 justify-center">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-10">
+            <h2 className="text-3xl font-bold text-slate-900 mb-4">Counties We Serve</h2>
+            <p className="text-slate-600">
+              We currently serve 10 Georgia counties for both adult home health and GAPP referrals.
+            </p>
+          </div>
+
+          <div className="flex flex-wrap gap-3 justify-center mb-14">
             {counties.map((county) => (
               <span
                 key={county}
@@ -163,6 +159,18 @@ export default function GappPage() {
                 {county}
               </span>
             ))}
+          </div>
+
+          {/* Flyer image below counties */}
+          <div className="relative w-full max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-xl">
+            <Image
+              src="https://ik.imagekit.io/scmchurch/WhatsApp%20Image%202026-11-30%20at%2017.59.10.jpeg"
+              alt="Georgia Pediatric Program (GAPP) — Remmy Moore Healthcare Agency LLC"
+              width={800}
+              height={450}
+              sizes="(max-width: 768px) 100vw, 768px"
+              className="w-full h-auto"
+            />
           </div>
         </div>
       </section>
@@ -205,10 +213,7 @@ export default function GappPage() {
           <ul className="grid grid-cols-1 sm:grid-cols-2 gap-x-10 gap-y-3">
             {referralItems.map((item) => (
               <li key={item} className="flex items-start gap-3">
-                <CheckCircle
-                  className="text-blue-500 w-5 h-5 mt-0.5 flex-shrink-0"
-                  aria-hidden="true"
-                />
+                <CheckCircle className="text-blue-500 w-5 h-5 mt-0.5 flex-shrink-0" aria-hidden="true" />
                 <span className="text-slate-700">{item}</span>
               </li>
             ))}
@@ -225,10 +230,7 @@ export default function GappPage() {
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-8">
             <div className="flex flex-col items-center gap-3">
               <Phone className="w-8 h-8 text-white/80" aria-hidden="true" />
-              <a
-                href="tel:+16785994557"
-                className="text-white font-semibold text-lg hover:underline"
-              >
+              <a href="tel:+16785994557" className="text-white font-semibold text-lg hover:underline">
                 (678) 599-4557
               </a>
             </div>
@@ -239,10 +241,7 @@ export default function GappPage() {
             </div>
             <div className="flex flex-col items-center gap-3">
               <Mail className="w-8 h-8 text-white/80" aria-hidden="true" />
-              <a
-                href="mailto:info@remmymoorehealth.com"
-                className="text-white font-semibold text-lg hover:underline break-all"
-              >
+              <a href="mailto:info@remmymoorehealth.com" className="text-white font-semibold text-lg hover:underline break-all">
                 info@remmymoorehealth.com
               </a>
             </div>
