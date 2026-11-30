@@ -14,6 +14,8 @@ import {
   ChevronDown,
 } from "lucide-react";
 
+
+
 const trustBadges = [
   { icon: Shield,       label: "HIPAA Compliant"    },
   { icon: CheckCircle,  label: "Licensed & Insured" },
@@ -79,8 +81,8 @@ export default function Hero() {
             className="text-[2.6rem] sm:text-5xl lg:text-6xl xl:text-[4rem]
                        font-extrabold text-white leading-[1.1] tracking-tight mb-5"
           >
-            Compassionate Care,{" "}
-            <span className="text-sky-300">Delivered at Home.</span>
+            Home Health Care for{" "}
+            <span className="text-sky-300">Adults and Families</span>
           </motion.h1>
 
           {/* rule */}
@@ -98,9 +100,7 @@ export default function Hero() {
             transition={{ duration: 0.6, delay: 0.45 }}
             className="text-base sm:text-lg text-white/65 leading-relaxed mb-10 max-w-lg"
           >
-            For every age, every stage of life. Our licensed caregivers bring
-            professional, personalised care directly to your home — so your
-            loved ones can thrive in comfort and dignity.
+            Remmy Moore Healthcare Agency LLC provides adult home health care in Rockmart and surrounding Georgia communities, including skilled nursing, wound care, CNA and personal care services, respite care, companionship, and help with activities of daily living. Private pay is accepted. In addition, Remmy Moore is a Georgia Medicaid-enrolled provider for the Georgia Pediatric Program (GAPP) for medically fragile children and youth under 21.
           </motion.p>
 
           {/* CTAs */}
@@ -120,23 +120,24 @@ export default function Hero() {
                            shadow-lg shadow-blue-700/40
                            transition-colors duration-200"
               >
-                Get Started
+                Request Adult Care
                 <ArrowRight className="w-4 h-4" />
               </motion.button>
             </Link>
 
-            <motion.a
-              whileHover={{ scale: 1.03 }}
-              whileTap={{ scale: 0.97 }}
-              href="tel:+16785994557"
-              className="flex items-center gap-2 px-7 py-3.5 rounded-xl
-                         bg-white/10 backdrop-blur-sm border border-white/20
-                         text-white font-semibold text-sm
-                         hover:bg-white/16 transition-colors duration-200"
-            >
-              <Phone className="w-4 h-4" />
-              Call Now
-            </motion.a>
+            <Link href="/gapp">
+              <motion.button
+                whileHover={{ scale: 1.03 }}
+                whileTap={{ scale: 0.97 }}
+                className="flex items-center gap-2 px-7 py-3.5 rounded-xl
+                           bg-white/10 backdrop-blur-sm border border-white/20
+                           text-white font-semibold text-sm
+                           hover:bg-white/16 transition-colors duration-200"
+              >
+                <Phone className="w-4 h-4" />
+                GAPP Referrals
+              </motion.button>
+            </Link>
 
           </motion.div>
 

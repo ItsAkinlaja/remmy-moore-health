@@ -11,6 +11,7 @@ import {
   CheckCircle,
   MessageSquare,
   ArrowRight,
+  Printer,
 } from "lucide-react";
 
 const contactInfo = [
@@ -20,6 +21,13 @@ const contactInfo = [
     value: "678 599 4557",
     href: "tel:+16785994557",
     description: "Our care coordinators are always available to help."
+  },
+  {
+    icon: Printer,
+    label: "Fax Referrals",
+    value: "(678) 530-1012",
+    href: null,
+    description: "Send referral documents securely by fax."
   },
   {
     icon: Mail,

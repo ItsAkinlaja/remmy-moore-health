@@ -8,6 +8,7 @@ import {
   MapPin,
   Clock,
   Shield,
+  Printer,
 } from "lucide-react";
 
 const primaryPhone = "678 599 4557";
@@ -67,6 +68,7 @@ import Link from "next/link";
 const quickLinks = [
   { label: "About Us", href: "/about" },
   { label: "Services", href: "/services" },
+  { label: "GAPP", href: "/gapp" },
   { label: "Careers", href: "/careers" },
   { label: "Coverage & Eligibility", href: "/coverage" },
   { label: "Testimonials", href: "/testimonials" },
@@ -188,6 +190,16 @@ export default function Footer() {
                   </div>
                 </div>
               </a>
+
+              <div className="flex items-start gap-3">
+                <div className="w-8 h-8 rounded-lg bg-blue-600/20 flex items-center justify-center flex-shrink-0">
+                  <Printer className="w-4 h-4 text-blue-400" aria-hidden="true" />
+                </div>
+                <div>
+                  <div className="text-xs text-slate-500 mb-0.5">Fax</div>
+                  <div className="text-slate-300 text-sm">(678) 530-1012</div>
+                </div>
+              </div>
 
               <a
                 href={contactEmailHref}

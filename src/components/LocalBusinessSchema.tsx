@@ -14,6 +14,7 @@ export default function LocalBusinessSchema() {
       "Compassionate, professional home health care services in Rockmart, GA and surrounding Polk County. Accepting Medicaid, Medicare, and private pay. Skilled nursing, ADL assistance, elderly care, pediatric care, and more.",
     url: "https://www.remmymoorehealth.com",
     telephone: "+16785994557",
+    faxNumber: "+16785301012",
     email: "info@remmymoorehealth.com",
     logo: {
       "@type": "ImageObject",
@@ -76,6 +77,34 @@ export default function LocalBusinessSchema() {
       {
         "@type": "City",
         name: "Rome",
+      },
+      {
+        "@type": "County",
+        name: "Cobb County",
+      },
+      {
+        "@type": "County",
+        name: "Cherokee County",
+      },
+      {
+        "@type": "County",
+        name: "Bartow County",
+      },
+      {
+        "@type": "County",
+        name: "Douglas County",
+      },
+      {
+        "@type": "County",
+        name: "Gwinnett County",
+      },
+      {
+        "@type": "County",
+        name: "DeKalb County",
+      },
+      {
+        "@type": "County",
+        name: "Fulton County",
       },
     ],
     openingHoursSpecification: [
@@ -167,6 +196,15 @@ export default function LocalBusinessSchema() {
             name: "Medicaid & Medicare Home Health",
             description:
               "Home health care fully covered under Georgia Medicaid and Medicare plans.",
+          },
+        },
+        {
+          "@type": "Offer",
+          itemOffered: {
+            "@type": "Service",
+            name: "Georgia Pediatric Program (GAPP) Home Nursing",
+            description:
+              "Licensed, Georgia Medicaid-enrolled GAPP home nursing for medically fragile children and youth under 21 in northwest Georgia.",
           },
         },
       ],
