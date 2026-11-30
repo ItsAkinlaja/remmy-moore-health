@@ -164,7 +164,7 @@ export default function GappPage() {
           {/* Flyer image below counties */}
           <div className="relative w-full max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-xl">
             <Image
-              src="https://ik.imagekit.io/scmchurch/WhatsApp%20Image%202026-11-30%20at%2017.59.10.jpeg"
+              src="https://ik.imagekit.io/scmchurch/Remmy%20Moore%20Healthcare%20Agency%20Showcase.png"
               alt="Georgia Pediatric Program (GAPP) — Remmy Moore Healthcare Agency LLC"
               width={800}
               height={450}
