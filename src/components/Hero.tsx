@@ -100,7 +100,9 @@ export default function Hero() {
             transition={{ duration: 0.6, delay: 0.45 }}
             className="text-base sm:text-lg text-white/65 leading-relaxed mb-10 max-w-lg"
           >
-            Remmy Moore Healthcare Agency LLC provides skilled nursing, personal care, and home health services in Rockmart, GA — for adults, families, and medically fragile children through Georgia's GAPP program. Private pay and Medicaid accepted.
+            For every age, every stage of life. Our licensed caregivers bring
+              professional, personalised care directly to your home — so your
+              loved ones can thrive in comfort and dignity.
           </motion.p>
 
           {/* CTAs */}
@@ -120,7 +122,7 @@ export default function Hero() {
                            shadow-lg shadow-blue-700/40
                            transition-colors duration-200"
               >
-                Request Adult Care
+                Request Care
                 <ArrowRight className="w-4 h-4" />
               </motion.button>
             </Link>
