@@ -82,7 +82,7 @@ export default function Hero() {
                        font-extrabold text-white leading-[1.1] tracking-tight mb-5"
           >
             Home Health Care for{" "}
-            <span className="text-sky-300">Adults and Families</span>
+            <span className="text-sky-300">Adults and Kids</span>
           </motion.h1>
 
           {/* rule */}
