@@ -18,12 +18,12 @@ import {
 export const metadata: Metadata = {
   title: "Georgia Pediatric Program (GAPP) Home Nursing – Rockmart, GA | Remmy Moore",
   description:
-    "Remmy Moore Healthcare Agency LLC is a licensed, Georgia Medicaid-enrolled GAPP provider serving medically fragile children in Polk, Paulding, Cobb, Cherokee, Floyd, Bartow, Douglas, Gwinnett, DeKalb, and Fulton counties. Call (678) 599-4557.",
+    "Remmy Moore Healthcare Agency LLC is a licensed, Georgia Medicaid-enrolled GAPP provider serving medically fragile children in Paulding, Cobb, Cherokee, Floyd, Bartow, Douglas, Gwinnett, DeKalb, and Fulton counties. Call (678) 599-4557.",
   alternates: { canonical: "https://www.remmymoorehealth.com/gapp" },
   openGraph: {
     title: "Georgia Pediatric Program (GAPP) Home Nursing – Rockmart, GA | Remmy Moore",
     description:
-      "Remmy Moore Healthcare Agency LLC is a licensed, Georgia Medicaid-enrolled GAPP provider serving medically fragile children in Polk, Paulding, Cobb, Cherokee, Floyd, Bartow, Douglas, Gwinnett, DeKalb, and Fulton counties. Call (678) 599-4557.",
+      "Remmy Moore Healthcare Agency LLC is a licensed, Georgia Medicaid-enrolled GAPP provider serving medically fragile children in Paulding, Cobb, Cherokee, Floyd, Bartow, Douglas, Gwinnett, DeKalb, and Fulton counties. Call (678) 599-4557.",
     url: "https://www.remmymoorehealth.com/gapp",
   },
 };
@@ -52,7 +52,7 @@ const services = [
 ];
 
 const counties = [
-  "Polk","Paulding","Cobb","Cherokee",
+  "Paulding","Cobb","Cherokee",
   "Floyd","Bartow","Douglas","Gwinnett","DeKalb","Fulton",
 ];
 

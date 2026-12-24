@@ -17,10 +17,10 @@ import {
 
 
 const trustBadges = [
-  { icon: Shield,       label: "HIPAA Compliant"    },
-  { icon: CheckCircle,  label: "Licensed & Insured" },
-  { icon: Award,        label: "Background Checked" },
-  { icon: Heart,        label: "Medicaid & Medicare"},
+  { icon: Shield,       label: "HIPAA Compliant"       },
+  { icon: CheckCircle,  label: "Licensed & Insured"    },
+  { icon: Award,        label: "Background Checked"    },
+  { icon: Heart,        label: "Medicaid GAPP & Private Pay" },
 ];
 
 export default function Hero() {

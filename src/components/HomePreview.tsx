@@ -66,10 +66,7 @@ function StatItem({
 
 // ── Stats data ────────────────────────────────────────────
 const statsData = [
-  { target: 500, suffix: "+", label: "Families Served", isText: false },
-  { target: 0,   suffix: "",  label: "Professional Team", isText: true, textValue: "Licensed" },
-  { target: 98,  suffix: "%", label: "Satisfaction",      isText: false },
-  { target: 24,  suffix: "/7",label: "Care Support",      isText: false },
+  { target: 0, suffix: "", label: "Professional Team", isText: true, textValue: "Licensed" },
 ];
 
 const links = [
@@ -83,7 +80,7 @@ const links = [
     href: "/coverage",
     icon: CreditCard,
     title: "Insurance & Coverage",
-    description: "We accept Medicare, Medicaid, and all private insurance plans for all ages.",
+    description: "We accept Medicaid GAPP and Private Pay for all care services across our coverage counties.",
   },
   {
     href: "/faq",
@@ -101,7 +98,7 @@ export default function HomePreview() {
     <section className="py-24 bg-white" aria-label="Quick links">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
-        {/* Stats */}
+        {/* Stats — hidden until full data is available
         <div
           ref={statsRef}
           className="grid grid-cols-2 lg:grid-cols-4 gap-8 mb-24 border-y border-slate-100 py-12"
@@ -118,6 +115,7 @@ export default function HomePreview() {
             />
           ))}
         </div>
+        */}
 
         {/* Links Grid */}
         <div className="grid md:grid-cols-3 gap-8">
